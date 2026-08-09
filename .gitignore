@@ -1,0 +1,33 @@
+# Gradle build & cache directories
+.gradle/
+build/
+bin/
+
+# Spring Boot application configuration files (sensitive data)
+application.properties
+application.yml
+application-*.properties
+application-*.yml
+**/src/main/resources/application.properties
+**/src/main/resources/application.yml
+**/src/main/resources/application-*.properties
+**/src/main/resources/application-*.yml
+
+# IDE configuration files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Compiled class files & Executable archives
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
